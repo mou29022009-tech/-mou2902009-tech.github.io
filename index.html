@@ -1,0 +1,588 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rubina Arfin Mou | Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --purple: #9270ad;
+    --dark: #59446b;
+    --pink: #e8a9c9;
+    --light: #fcf7ff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #ffffffd9;
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #9270ad15;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: var(--purple);
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin-left: 18px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d47cac;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+    radial-gradient(circle at 15% 20%, #f5d9ed, transparent 35%),
+    radial-gradient(circle at 85% 80%, #e5d8fa, transparent 35%),
+    linear-gradient(135deg,#fff7fc,#f2e9ff);
+}
+
+.hero-content {
+    max-width: 750px;
+    animation: appear 1.2s ease;
+}
+
+.hero .tag {
+    background: #ffffffbd;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 30px;
+    color: #a276ae;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 7vw, 60px);
+    color: #805b9b;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #816c8d;
+    font-size: 15px;
+}
+
+.hero .button {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 12px 30px;
+    background: linear-gradient(135deg,#ad87c4,#df9fc2);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 7px 20px #b58bc64d;
+    transition: .3s;
+}
+
+.hero .button:hover {
+    transform: translateY(-4px);
+}
+
+/* COMMON SECTIONS */
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 65px 22px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #8964a5;
+}
+
+.section-title p {
+    color: #aa8ab3;
+    font-size: 13px;
+}
+
+/* CARDS */
+
+.card {
+    background: #ffffff;
+    border: 1px solid #f0e3f3;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px #a985bd14;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px #a985bd27;
+}
+
+.card h3 {
+    color: #976bb1;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+/* IDENTITY */
+
+.identity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 20px;
+}
+
+.info {
+    padding: 13px 0;
+    border-bottom: 1px solid #f1e7f4;
+    font-size: 14px;
+}
+
+.info strong {
+    color: #a477b6;
+}
+
+/* EDUCATION */
+
+.education {
+    background: linear-gradient(135deg,#f4e9fc,#fff0f7);
+    text-align: center;
+    border-radius: 25px;
+    padding: 40px 20px;
+}
+
+.education .icon {
+    font-size: 45px;
+}
+
+.education h3 {
+    color: #8964a5;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+/* HOBBIES */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+    gap: 18px;
+}
+
+.hobby {
+    background: white;
+    text-align: center;
+    padding: 28px 15px;
+    border-radius: 20px;
+    border: 1px solid #f0e2f3;
+    transition: .3s;
+}
+
+.hobby:hover {
+    transform: translateY(-6px);
+    background: #fff2fa;
+}
+
+.hobby span {
+    font-size: 35px;
+}
+
+.hobby h3 {
+    color: #916baa;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* DREAM */
+
+.dream {
+    text-align: center;
+    padding: 50px 25px;
+    background: linear-gradient(135deg,#eee3fa,#fce6f1);
+    border-radius: 25px;
+}
+
+.dream .icon {
+    font-size: 55px;
+}
+
+.dream h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #9166a7;
+    margin: 10px;
+}
+
+/* QUOTE */
+
+.quote {
+    text-align: center;
+    padding: 35px 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-style: italic;
+    color: #a46e9e;
+}
+
+/* FOOTER */
+
+footer {
+    background: #765b88;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .container {
+        padding: 45px 16px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">Rubina ♡</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#dream">Dream</a>
+    </div>
+</nav>
+
+<!-- HOMEPAGE -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="tag">
+            ✨ Welcome to My Personal World
+        </div>
+
+        <h1>
+        ℛ𝓊𝒷𝒾𝓃𝒶 𝒶𝓇𝒻𝒾𝓃 𝓂𝑜𝓊
+        </h1>
+
+        <p>
+        A Dreamer with a Purpose
+        <br>
+        Student | Learner | Future Doctor
+        </p>
+
+        <a href="#about" class="button">
+        Discover My Story ♡
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT ME -->
+
+<section class="container" id="about">
+
+    <div class="section-title">
+        <h2>About Me 🌷</h2>
+        <p>A little introduction to my world</p>
+    </div>
+
+    <div class="card">
+
+        <h3>✨ Hello, I'm Rubina!</h3>
+
+        <p>
+        I am an ambitious and curious student
+        from Bangladesh. I love exploring new
+        ideas, discovering knowledge, and
+        continuously improving myself.
+
+        I believe that life is a beautiful journey
+        of learning, growing, and achieving dreams.
+
+        I always try to become a better version
+        of myself through dedication and discipline.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- IDENTITY -->
+
+<section class="container">
+
+    <div class="section-title">
+        <h2>My Identity 🦋</h2>
+        <p>Know a little more about me</p>
+    </div>
+
+    <div class="identity-grid">
+
+        <div class="card">
+            <h3>Personal Profile</h3>
+
+            <div class="info">
+                <strong>Name:</strong> Rubina Arfin Mou
+            </div>
+
+            <div class="info">
+                <strong>Nationality:</strong> Bangladeshi
+            </div>
+
+            <div class="info">
+                <strong>Location:</strong> Bangladesh
+            </div>
+
+            <div class="info">
+                <strong>Occupation:</strong> Student
+            </div>
+
+            <div class="info">
+                <strong>Personality:</strong> Ambitious & Curious
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>My Values</h3>
+
+            <div class="info">♡ Knowledge</div>
+            <div class="info">♡ Discipline</div>
+            <div class="info">♡ Kindness</div>
+            <div class="info">♡ Confidence</div>
+            <div class="info">♡ Self-improvement</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section class="container" id="education">
+
+    <div class="section-title">
+        <h2>My Education 📚</h2>
+        <p>My academic journey</p>
+    </div>
+
+    <div class="education">
+
+        <div class="icon">🎓</div>
+
+        <h3>RAJCPSC</h3>
+
+        <p>
+        Higher Secondary Certificate (HSC)
+        </p>
+
+        <p><strong>Group:</strong> Science</p>
+
+        <p><strong>Country:</strong> Bangladesh</p>
+
+        <p>
+        Learning today, leading tomorrow.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- HOBBIES -->
+
+<section class="container" id="hobbies">
+
+    <div class="section-title">
+        <h2>My Hobbies & Habits 🌿</h2>
+        <p>Little things that make me happy</p>
+    </div>
+
+    <div class="hobby-grid">
+
+        <div class="hobby">
+            <span>📖</span>
+            <h3>Reading Books</h3>
+            <p>Exploring knowledge and imagination.</p>
+        </div>
+
+        <div class="hobby">
+            <span>💡</span>
+            <h3>Learning Skills</h3>
+            <p>Discovering something new every day.</p>
+        </div>
+
+        <div class="hobby">
+            <span>💪</span>
+            <h3>Fitness</h3>
+            <p>Building strength and healthy habits.</p>
+        </div>
+
+        <div class="hobby">
+            <span>✈️</span>
+            <h3>Travelling</h3>
+            <p>Exploring new places and experiences.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DREAM -->
+
+<section class="container" id="dream">
+
+    <div class="section-title">
+        <h2>My Dream & Ambition ✨</h2>
+        <p>The future I am working towards</p>
+    </div>
+
+    <div class="dream">
+
+        <div class="icon">🩺</div>
+
+        <h2>Future Doctor</h2>
+
+        <p>
+        My biggest dream is to become a doctor.
+
+        I want to study medical science, help people,
+        serve humanity, and make a positive difference
+        in society.
+
+        I believe every small effort today can
+        bring me closer to my dream.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- MOTTO -->
+
+<section class="container">
+
+    <div class="section-title">
+        <h2>My Personal Motto 💌</h2>
+    </div>
+
+    <div class="card quote">
+
+        "Dream with courage,
+        learn with curiosity,
+        grow with grace,
+        and serve with kindness."
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>Made with ♡ by Rubina Arfin Mou</p>
+
+    <p>My Identity • My Journey • My Dream</p>
+
+    <p>© 2026 | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
